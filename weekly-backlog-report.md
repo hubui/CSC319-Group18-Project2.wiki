@@ -1,12 +1,13 @@
 ### 18.04.17 - 25.04.17
-individually looking through the assignment and code, getting an idea about the project
-* first group meeting = backlog -> completed 
+we roughly divided the workload but still possible to work on each others task together.
+* ly - task1
+* toth - task2
+* ly & toth - task 4,5
 
 ### 26.04.17 - 02.05.17
-working on assigned tasks
-* task1 = backlog -> completed
-* task2 = backlog -> completed
-* task4 = backlog -> doing
+we worked individually on the tasks and update on each others progress
+* ly finished task 1 & 2
+* toth look over task1 and improve. work on task 2
 
 ### 03.05.17 - 04.05.17
-working on assigned tasks
+
