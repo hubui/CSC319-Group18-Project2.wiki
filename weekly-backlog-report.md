@@ -7,3 +7,6 @@ working on assigned tasks
 * task1 = backlog -> completed
 * task2 = backlog -> completed
 * task4 = backlog -> doing
+
+### 03.05.17 - 04.05.17
+working on assigned tasks
